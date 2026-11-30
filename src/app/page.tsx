@@ -30,7 +30,6 @@ export default async function HomePage() {
               aria-hidden
               className="absolute inset-0 h-full w-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-dark/80 to-brand-dark/40" />
           </>
         )}
         <div className="relative container-x py-24 md:py-32">
