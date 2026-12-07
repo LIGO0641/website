@@ -68,7 +68,7 @@ export default async function HomePage() {
           <p className="section-eyebrow">Our Products</p>
           <h2 className="section-title">Core Products</h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm text-muted-foreground">
-            Factory-direct manufacturing with stable quality and OEM support.
+            Direct sourcing from China's wire mesh hub — stable quality, custom specs and OEM support.
           </p>
         </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -174,7 +174,7 @@ export default async function HomePage() {
           <h2 className="text-2xl font-extrabold sm:text-3xl">Ready to Start Your Project?</h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-white/85">
             Send us your requirements — specifications, quantity and destination port — and get a
-            factory-direct quotation within 24 hours.
+            competitive quotation within 24 hours.
           </p>
           <Button asChild size="lg" variant="secondary" className="mt-8">
             <Link href="/inquiry">Get a Free Quotation</Link>

@@ -5,7 +5,7 @@ import { getProductsByCategory } from '@/lib/content';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Browse all product categories. Factory-direct manufacturing, OEM/ODM support and stable export quality.',
+  description: "Browse all product categories. Mill-direct sourcing from China's wire mesh hub, OEM/ODM support and stable export quality.",
   alternates: { canonical: '/products' },
 };
 
@@ -18,7 +18,7 @@ export default async function ProductsPage() {
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Products' }]} />
       <h1 className="text-3xl font-extrabold text-ink">Products</h1>
       <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-        All products are manufactured in-house with OEM/ODM support. Click any product for full specifications.
+        All products come from vetted mills in China's wire mesh hub, with OEM/ODM support. Click any product for full specifications.
       </p>
 
       {grouped.map(({ category, products }) => (
