@@ -1,15 +1,16 @@
 import Link from 'next/link';
 import ProductCard from '@/components/ProductCard';
+import HeroCarousel from '@/components/HeroCarousel';
 import { Button } from '@/components/ui/button';
 import {
   getBanners, getHomeBlocks, getProducts,
-  getCases, getNews, getSettings,
+  getCases, getNews,
 } from '@/lib/content';
 
-/** 首页：Banner → 信任数据条 → 产品区 → 企业优势 → 案例 → 新闻 → CTA。 */
+/** 首页：Hero 产品轮播 → 信任数据条 → 产品区 → 企业优势 → 案例 → 新闻 → CTA。 */
 export default async function HomePage() {
-  const [banners, homeBlocks, products, cases, news, settings] = await Promise.all([
-    getBanners(), getHomeBlocks(), getProducts(), getCases(), getNews(), getSettings(),
+  const [banners, homeBlocks, products, cases, news] = await Promise.all([
+    getBanners(), getHomeBlocks(), getProducts(), getCases(), getNews(),
   ]);
   const stats = homeBlocks.trustStats;
   const advantages = homeBlocks.advantages;
@@ -19,31 +20,26 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Hero Banner */}
+      {/* Hero Banner：品牌标题 + 四产品轮播 */}
       <section className="relative bg-brand-dark text-white">
-        {hero.image && (
-          <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={hero.image}
-              alt=""
-              aria-hidden
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-          </>
-        )}
-        <div className="relative container-x py-24 md:py-32">
-          <div className="max-w-2xl">
-            <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
+        <div className="container-x py-14 md:py-16">
+          <div className="mx-auto max-w-3xl text-center">
+            <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
               {hero.title}
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-white/80">
+            <p className="mt-3 text-sm leading-relaxed text-white/80 sm:text-base">
               {hero.subtitle}
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Button asChild size="lg"><Link href={hero.ctaHref || '/inquiry'}>{hero.ctaText || 'Get a Quote'}</Link></Button>
-              <Button asChild size="lg" variant="secondary"><Link href="/products">Browse Products</Link></Button>
-            </div>
+          </div>
+          <div className="mt-10">
+            <HeroCarousel
+              products={products.slice(0, 4).map((p) => ({
+                slug: p.slug,
+                name: p.name,
+                tagline: p.tagline,
+                image: p.image,
+              }))}
+            />
           </div>
         </div>
       </section>
