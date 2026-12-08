@@ -34,37 +34,45 @@ export default function HeroCarousel({ products }: { products: CarouselProduct[]
 
   if (count === 0) return null;
 
+  const hasImages = products.some((p) => p.image);
+
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      <div className="relative h-[470px] md:h-[400px] lg:h-[420px]">
+      <div
+        className={`relative ${
+          hasImages ? 'h-[470px] md:h-[400px] lg:h-[420px]' : 'h-[300px] md:h-[320px]'
+        }`}
+      >
         {products.map((p, i) => (
           <div
             key={p.slug}
             aria-hidden={i !== index}
-            className={`absolute inset-0 grid items-center gap-6 transition-opacity duration-700 md:grid-cols-2 ${
-              i === index ? 'opacity-100' : 'pointer-events-none opacity-0'
-            }`}
+            className={`absolute inset-0 grid items-center gap-6 transition-opacity duration-700 ${
+              p.image ? 'md:grid-cols-2' : ''
+            } ${i === index ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
           >
-            <div>
+            <div className={p.image ? '' : 'mx-auto max-w-2xl text-center'}>
               <h2 className="text-2xl font-extrabold leading-tight text-white sm:text-3xl lg:text-4xl">
                 {p.name}
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-white/80 sm:text-base">{p.tagline}</p>
-              <div className="mt-6 flex flex-wrap gap-3">
+              <div className={`mt-6 flex flex-wrap gap-3 ${p.image ? '' : 'justify-center'}`}>
                 <Button asChild><Link href={`/products/${p.slug}`}>View Details</Link></Button>
                 <Button asChild variant="secondary"><Link href="/inquiry">Get a Quote</Link></Button>
               </div>
             </div>
-            <div className="overflow-hidden rounded-lg bg-white/5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={p.image}
-                alt={p.name}
-                className="h-44 w-full object-cover sm:h-56 md:h-72 lg:h-80"
-                width={800}
-                height={600}
-              />
-            </div>
+            {p.image && (
+              <div className="overflow-hidden rounded-lg bg-white/5">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={p.image}
+                  alt={p.name}
+                  className="h-44 w-full object-cover sm:h-56 md:h-72 lg:h-80"
+                  width={800}
+                  height={600}
+                />
+              </div>
+            )}
           </div>
         ))}
 

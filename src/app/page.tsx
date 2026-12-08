@@ -37,7 +37,8 @@ export default async function HomePage() {
                 slug: p.slug,
                 name: p.name,
                 tagline: p.tagline,
-                image: p.image,
+                // SVG 占位图不进轮播；真实产品图（.webp）到位后自动展示
+                image: p.image.endsWith('.svg') ? '' : p.image,
               }))}
             />
           </div>
