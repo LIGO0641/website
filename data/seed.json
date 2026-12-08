@@ -4,7 +4,13 @@
     "tagline": "Wire Mesh Fence Specialist Since 2016",
     "domain": "https://example.com",
     "description": "Wire mesh fence supplier from Hebei, China since 2016 — 3D curved fence panels, chain link fence, 358 security mesh and cattle fence. Wire 3.0–8.0mm, MOQ 300m.",
-    "seoKeywords": ["chain link fence manufacturer", "3D curved fence panel supplier", "358 security mesh fence", "cattle field fence exporter", "wire mesh fence china"],
+    "seoKeywords": [
+      "chain link fence manufacturer",
+      "3D curved fence panel supplier",
+      "358 security mesh fence",
+      "cattle field fence exporter",
+      "wire mesh fence china"
+    ],
     "logoText": "JUSHEN",
     "email": "liyueyang838@gmail.com",
     "phone": "+86 186 3281 0300",
@@ -14,13 +20,35 @@
     "footerNote": "Quality wire mesh fences from Hebei, China — 3D curved panels, chain link, 358 mesh and cattle fence, exported to 30+ countries since 2016."
   },
   "navigation": [
-    { "label": "Home", "href": "/" },
-    { "label": "About Us", "href": "/about" },
-    { "label": "Products", "href": "/products", "dropdown": true },
-    { "label": "Case Studies", "href": "/cases" },
-    { "label": "News", "href": "/news" },
-    { "label": "Inquiry", "href": "/inquiry" },
-    { "label": "Contact Us", "href": "/contact" }
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about"
+    },
+    {
+      "label": "Products",
+      "href": "/products",
+      "dropdown": true
+    },
+    {
+      "label": "Case Studies",
+      "href": "/cases"
+    },
+    {
+      "label": "News",
+      "href": "/news"
+    },
+    {
+      "label": "Inquiry",
+      "href": "/inquiry"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact"
+    }
   ],
   "categories": [
     {
@@ -47,7 +75,7 @@
         "The 3D curved fence panel is a rigid welded wire mesh panel with horizontal V-beam folds that stiffen the panel and resist climbing. It is the standard choice for highway, expressway, school and stadium perimeter fencing, combining high rigidity with a clean appearance.",
         "Panels are welded from low-carbon steel wire — Q235 standard, Q195 and S235J2 available — in mesh sizes from 50×100mm to 75×200mm and wire diameters from 3.0 to 8.0mm, finished with powder coating in standard RAL colors such as RAL 6005 green and RAL 7016 grey, or hot-dip galvanized."
       ],
-      "image": "/placeholders/product-a.svg",
+      "image": "/products/3d-curved-fence-panel.webp",
       "features": [
         "Horizontal V-beam folds give the panel high rigidity and anti-climb performance",
         "Wire diameter 3.0–8.0mm; mesh 50×100 / 50×150 / 50×200 / 75×100 / 75×200mm",
@@ -55,12 +83,30 @@
         "Powder coated RAL 6005 green / RAL 7016 grey, or hot-dip galvanized"
       ],
       "specs": [
-        { "param": "Material", "value": "Low-carbon steel wire Q235 (Q195, S235J2 optional)" },
-        { "param": "Wire Diameter", "value": "3.0–8.0 mm" },
-        { "param": "Mesh Size", "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm" },
-        { "param": "Coating", "value": "Powder coating (RAL 6005, RAL 7016) or hot-dip galvanized" },
-        { "param": "MOQ", "value": "300 m" },
-        { "param": "Lead Time", "value": "7 days for standard specs" }
+        {
+          "param": "Material",
+          "value": "Low-carbon steel wire Q235 (Q195, S235J2 optional)"
+        },
+        {
+          "param": "Wire Diameter",
+          "value": "3.0–8.0 mm"
+        },
+        {
+          "param": "Mesh Size",
+          "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm"
+        },
+        {
+          "param": "Coating",
+          "value": "Powder coating (RAL 6005, RAL 7016) or hot-dip galvanized"
+        },
+        {
+          "param": "MOQ",
+          "value": "300 m"
+        },
+        {
+          "param": "Lead Time",
+          "value": "7 days for standard specs"
+        }
       ],
       "quotableLine": "The 3D Curved Fence Panel from Hebei Jushen is a welded wire mesh panel made of Q235 low-carbon steel wire, with wire diameters of 3.0–8.0mm, mesh sizes from 50×100mm to 75×200mm, V-beam stiffened profile, powder-coated finish in RAL 6005 green or RAL 7016 grey, MOQ 300m and 7-day lead time for standard specifications.",
       "faq": [
@@ -89,7 +135,7 @@
         "Chain link fence (diamond mesh) is a flexible, economical woven fence supplied in rolls. It is widely used for farmland, sports fields, playgrounds, residential boundaries and construction sites.",
         "Woven from low-carbon steel wire (Q195 / Q235 / S235J2) with galvanized or PVC-coated finishes, it installs quickly on any terrain — rolls follow slopes and curves without cutting panels, and offcuts can be reused."
       ],
-      "image": "/placeholders/product-b.svg",
+      "image": "/products/chain-link-fence.webp",
       "features": [
         "Woven diamond mesh, supplied in rolls for easy transport and installation",
         "Galvanized or PVC-coated finish for outdoor service life",
@@ -97,12 +143,30 @@
         "MOQ 300m with 7-day lead time for standard specifications"
       ],
       "specs": [
-        { "param": "Material", "value": "Low-carbon steel wire Q195 / Q235 / S235J2" },
-        { "param": "Wire Diameter", "value": "3.0–8.0 mm" },
-        { "param": "Mesh Size", "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm" },
-        { "param": "Finish", "value": "Hot-dip galvanized or PVC coated" },
-        { "param": "MOQ", "value": "300 m" },
-        { "param": "Lead Time", "value": "7 days for standard specs" }
+        {
+          "param": "Material",
+          "value": "Low-carbon steel wire Q195 / Q235 / S235J2"
+        },
+        {
+          "param": "Wire Diameter",
+          "value": "3.0–8.0 mm"
+        },
+        {
+          "param": "Mesh Size",
+          "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm"
+        },
+        {
+          "param": "Finish",
+          "value": "Hot-dip galvanized or PVC coated"
+        },
+        {
+          "param": "MOQ",
+          "value": "300 m"
+        },
+        {
+          "param": "Lead Time",
+          "value": "7 days for standard specs"
+        }
       ],
       "quotableLine": "Chain Link Fence from Hebei Jushen is woven diamond-mesh fencing made of Q195/Q235 low-carbon steel wire, available in wire diameters from 3.0 to 8.0mm with galvanized or PVC-coated finish, MOQ 300m and 7-day lead time for standard specifications.",
       "faq": [
@@ -127,7 +191,7 @@
         "358 security mesh (anti-climb fence) has small apertures of approximately 76.2 × 12.7mm — too narrow to pass fingers or conventional climbing and cutting tools. It is the standard mesh for prisons, military sites, airports, substations and data centers.",
         "Panels are welded from low-carbon steel wire with galvanized or powder-coated (RAL) finishes. The narrow apertures also give the fence excellent through-vision, so cameras remain effective behind it."
       ],
-      "image": "/placeholders/product-c.svg",
+      "image": "/products/358-security-mesh.webp",
       "features": [
         "Aperture ~76.2 × 12.7mm — cannot be climbed with fingers or cut with bolt cutters",
         "High through-vision keeps CCTV coverage effective",
@@ -135,12 +199,30 @@
         "MOQ 300m with 7-day lead time for standard specifications"
       ],
       "specs": [
-        { "param": "Material", "value": "Low-carbon steel wire Q235 / Q195 / S235J2" },
-        { "param": "Wire Diameter", "value": "3.0–8.0 mm" },
-        { "param": "Aperture", "value": "76.2 × 12.7 mm (3\" × 0.5\", 358 standard)" },
-        { "param": "Coating", "value": "Powder coating (RAL 6005, RAL 7016) or hot-dip galvanized" },
-        { "param": "MOQ", "value": "300 m" },
-        { "param": "Lead Time", "value": "7 days for standard specs" }
+        {
+          "param": "Material",
+          "value": "Low-carbon steel wire Q235 / Q195 / S235J2"
+        },
+        {
+          "param": "Wire Diameter",
+          "value": "3.0–8.0 mm"
+        },
+        {
+          "param": "Aperture",
+          "value": "76.2 × 12.7 mm (3\" × 0.5\", 358 standard)"
+        },
+        {
+          "param": "Coating",
+          "value": "Powder coating (RAL 6005, RAL 7016) or hot-dip galvanized"
+        },
+        {
+          "param": "MOQ",
+          "value": "300 m"
+        },
+        {
+          "param": "Lead Time",
+          "value": "7 days for standard specs"
+        }
       ],
       "quotableLine": "358 Security Mesh Fence from Hebei Jushen is a welded wire mesh panel with apertures of approximately 76.2 × 12.7mm — too small for fingers or cutting tools — made of Q235 low-carbon steel wire in diameters from 3.0 to 8.0mm, with powder-coated or galvanized finish, MOQ 300m and 7-day lead time.",
       "faq": [
@@ -165,7 +247,7 @@
         "Cattle & field fence (hinge-joint knotted fence) is supplied in rolls for pastures, ranches and livestock enclosures. The hinge-joint knots let the mesh flex on impact without breaking — safe for cattle, horses and sheep.",
         "Woven from low-carbon steel wire (Q195 / Q235 / S235J2) in mesh sizes from 50×100mm to 75×200mm, with galvanized finish for long outdoor service life."
       ],
-      "image": "/placeholders/product-d.svg",
+      "image": "/products/cattle-field-fence.webp",
       "features": [
         "Hinge-joint knots flex on impact — safe against livestock pressure",
         "Wire diameter 3.0–8.0mm; mesh 50×100 / 50×150 / 50×200 / 75×100 / 75×200mm",
@@ -173,12 +255,30 @@
         "MOQ 300m with 7-day lead time for standard specifications"
       ],
       "specs": [
-        { "param": "Material", "value": "Low-carbon steel wire Q195 / Q235 / S235J2" },
-        { "param": "Wire Diameter", "value": "3.0–8.0 mm" },
-        { "param": "Mesh Size", "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm" },
-        { "param": "Finish", "value": "Hot-dip galvanized" },
-        { "param": "MOQ", "value": "300 m" },
-        { "param": "Lead Time", "value": "7 days for standard specs" }
+        {
+          "param": "Material",
+          "value": "Low-carbon steel wire Q195 / Q235 / S235J2"
+        },
+        {
+          "param": "Wire Diameter",
+          "value": "3.0–8.0 mm"
+        },
+        {
+          "param": "Mesh Size",
+          "value": "50×100 / 50×150 / 50×200 / 75×100 / 75×200 mm"
+        },
+        {
+          "param": "Finish",
+          "value": "Hot-dip galvanized"
+        },
+        {
+          "param": "MOQ",
+          "value": "300 m"
+        },
+        {
+          "param": "Lead Time",
+          "value": "7 days for standard specs"
+        }
       ],
       "quotableLine": "Cattle & Field Fence from Hebei Jushen is a hinge-joint knotted wire fence made of Q195/Q235 low-carbon steel wire, with wire diameters from 3.0 to 8.0mm, mesh sizes from 50×100mm to 75×200mm, galvanized finish, MOQ 300m and 7-day lead time.",
       "faq": [
@@ -213,10 +313,22 @@
     }
   ],
   "trustStats": [
-    { "value": "10+", "label": "Years of Experience (Since 2016)" },
-    { "value": "30+", "label": "Export Countries" },
-    { "value": "23,252 m", "label": "Largest Highway Project" },
-    { "value": "ISO", "label": "9001 Certified" }
+    {
+      "value": "10+",
+      "label": "Years of Experience (Since 2016)"
+    },
+    {
+      "value": "30+",
+      "label": "Export Countries"
+    },
+    {
+      "value": "23,252 m",
+      "label": "Largest Highway Project"
+    },
+    {
+      "value": "ISO",
+      "label": "9001 Certified"
+    }
   ],
   "advantages": [
     {
@@ -248,7 +360,9 @@
       ],
       "date": "2026-01-15",
       "image": "/placeholders/generic-thumb.svg",
-      "products": ["3d-curved-fence-panel"]
+      "products": [
+        "3d-curved-fence-panel"
+      ]
     },
     {
       "slug": "fast-delivery-trial-orders",
@@ -261,7 +375,9 @@
       ],
       "date": "2026-03-20",
       "image": "/placeholders/generic-thumb.svg",
-      "products": ["chain-link-fence"]
+      "products": [
+        "chain-link-fence"
+      ]
     }
   ],
   "news": [
@@ -305,9 +421,18 @@
       "Our product range covers wire diameters from 3.0 to 8.0mm in mesh sizes from 50×100mm to 75×200mm, woven and welded from Q195, Q235 and S235J2 low-carbon steel wire, with galvanized and powder-coated (RAL) finishes. Standard specifications ship within 7 days at a 300-meter MOQ."
     ],
     "factory": [
-      { "title": "Supply & Delivery", "text": "Coordinated weaving and welding supply lines in Hebei's wire mesh production hub; standard specifications ship within 7 days at MOQ 300m." },
-      { "title": "Quality System", "text": "ISO 9001 certified quality system. Raw material grades (Q195 / Q235 / S235J2) verified on arrival; wire diameter, mesh size and coating inspected before shipment." },
-      { "title": "OEM & Custom Specs", "text": "Custom mesh sizes, wire diameters, panel dimensions and RAL powder-coating colors produced to drawings or samples — as delivered on our 23,252m South America highway project (RAL 6005 & RAL 7016)." }
+      {
+        "title": "Supply & Delivery",
+        "text": "Coordinated weaving and welding supply lines in Hebei's wire mesh production hub; standard specifications ship within 7 days at MOQ 300m."
+      },
+      {
+        "title": "Quality System",
+        "text": "ISO 9001 certified quality system. Raw material grades (Q195 / Q235 / S235J2) verified on arrival; wire diameter, mesh size and coating inspected before shipment."
+      },
+      {
+        "title": "OEM & Custom Specs",
+        "text": "Custom mesh sizes, wire diameters, panel dimensions and RAL powder-coating colors produced to drawings or samples — as delivered on our 23,252m South America highway project (RAL 6005 & RAL 7016)."
+      }
     ],
     "culture": "We believe long-term partnership starts with honest specifications: every quotation states material grade, wire diameter, mesh size and coating exactly as produced — and 300-meter trial orders let new buyers verify that before scaling up.",
     "image": "/placeholders/about-factory.svg"
