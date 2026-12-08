@@ -28,7 +28,7 @@ export default function HeroCarousel({ products }: { products: CarouselProduct[]
 
   useEffect(() => {
     if (paused || count <= 1) return;
-    const timer = setInterval(() => setIndex((i) => (i + 1) % count), 5000);
+    const timer = setInterval(() => setIndex((i) => (i + 1) % count), 3000);
     return () => clearInterval(timer);
   }, [paused, count]);
 
