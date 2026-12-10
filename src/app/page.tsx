@@ -12,6 +12,7 @@ export default async function HomePage() {
     getBanners(), getHomeBlocks(), getProducts(), getCases(), getNews(),
   ]);
   const stats = homeBlocks.trustStats;
+  const exportStat = stats.find((s) => /export/i.test(s.label));
   const advantages = homeBlocks.advantages;
   const hero = banners[0];
   const secondary = banners[1];
@@ -19,10 +20,9 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Hero Banner：整幅背景大图满屏（-mt-16 让图片延伸到透明导航栏后面）
-          纯视觉版：Hero 内不放文字/轮播，只保留 SEO 用的隐藏 H1。
-          如需恢复四产品文字轮播，把下方注释的 <HeroCarousel> 取消注释即可。 */}
-      <section className="relative -mt-16 min-h-[calc(100vh-0px)] bg-brand-dark">
+      {/* Hero Banner：徽标 + 大写两行标题 + 右侧双按钮 + 底部产品导航条
+          版式参考行业站，配色/组件沿用本站品牌蓝体系（-mt-16 让图片延伸到透明导航栏后面） */}
+      <section className="relative -mt-16 flex min-h-[calc(100vh-0px)] flex-col bg-brand-dark">
         {hero.image && (
           <>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -36,19 +36,61 @@ export default async function HomePage() {
             <div className="absolute inset-0 bg-black/30" />
           </>
         )}
-        <div className="relative container-x">
-          {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
-          <h1 className="sr-only">{hero.title}</h1>
-          {/*
-          <HeroCarousel
-            products={products.slice(0, 4).map((p) => ({
-              slug: p.slug,
-              name: p.name,
-              tagline: p.tagline,
-              image: '',
-            }))}
-          />
-          */}
+
+        <div className="relative flex flex-1 flex-col justify-center pb-8 pt-32">
+          <div className="container-x">
+            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
+              <div>
+                <span className="inline-flex items-center rounded border border-white/35 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-white/90">
+                  Metal Products Manufacturer
+                </span>
+                <h1 className="mt-7 text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+                  {hero.title}
+                </h1>
+                <p className="mt-7 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
+                  {hero.subtitle}
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3 sm:flex-row lg:w-64 lg:flex-col">
+                <Button
+                  asChild
+                  size="lg"
+                  className="justify-between px-7 text-xs font-bold uppercase tracking-widest"
+                >
+                  <Link href="/products">
+                    Explore Products <span aria-hidden>›</span>
+                  </Link>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="justify-between border-white/45 bg-transparent px-7 text-xs font-bold uppercase tracking-widest text-white hover:bg-white/10 hover:text-white"
+                >
+                  <Link href="/inquiry">
+                    Get a Quote <span aria-hidden>›</span>
+                  </Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+
+          {/* 底部产品导航条 */}
+          <div className="container-x mt-14">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/20 pt-5">
+              <div className="flex flex-wrap items-center gap-x-10 gap-y-2 text-sm text-white/85">
+                {products.slice(0, 4).map((p) => (
+                  <Link key={p.slug} href={`/products/${p.slug}`} className="hover:text-white">
+                    {p.name}
+                  </Link>
+                ))}
+              </div>
+              <span className="text-sm font-bold text-white">
+                {exportStat?.value ?? '30+'} Countries
+              </span>
+            </div>
+          </div>
         </div>
       </section>
 
