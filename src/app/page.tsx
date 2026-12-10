@@ -23,17 +23,13 @@ export default async function HomePage() {
       {/* Hero Banner：四产品轮播满屏（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
       <section className="relative -mt-16 flex min-h-[calc(100vh-0px)] flex-col justify-center bg-brand-dark pb-10 pt-24 text-white md:pb-12">
         {hero.image && (
-          <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={hero.image}
-              alt=""
-              aria-hidden
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-            {/* 中性渐变纱罩：左侧文字区压暗保证可读，右侧保留图片亮点 */}
-            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/15" />
-          </>
+          /* eslint-disable-next-line @next/next/no-img-element */
+          <img
+            src={hero.image}
+            alt=""
+            aria-hidden
+            className="absolute inset-0 h-full w-full object-cover"
+          />
         )}
         <div className="relative container-x flex flex-1 flex-col justify-center">
           {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
