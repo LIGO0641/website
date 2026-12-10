@@ -22,7 +22,20 @@ export default async function HomePage() {
     <>
       {/* Hero Banner：品牌标题 + 四产品轮播（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
       <section className="relative -mt-16 bg-brand-dark pb-14 pt-[120px] text-white md:pb-16 md:pt-[128px]">
-        <div className="container-x">
+        {hero.image && (
+          <>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={hero.image}
+              alt=""
+              aria-hidden
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            {/* 中性深色纱罩：保证白字在亮背景图上可读 */}
+            <div className="absolute inset-0 bg-black/50" />
+          </>
+        )}
+        <div className="relative container-x">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
               {hero.title}
