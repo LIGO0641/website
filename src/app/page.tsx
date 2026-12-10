@@ -36,7 +36,7 @@ export default async function HomePage() {
           </>
         )}
         <div className="relative container-x">
-          <div className="mx-auto max-w-3xl text-center">
+          <div className="max-w-3xl">
             <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
               {hero.title}
             </h1>
