@@ -31,8 +31,8 @@ export default async function HomePage() {
               aria-hidden
               className="absolute inset-0 h-full w-full object-cover"
             />
-            {/* 中性深色纱罩：保证白字在亮背景图上可读 */}
-            <div className="absolute inset-0 bg-black/50" />
+            {/* 中性渐变纱罩：左侧文字区压暗保证可读，右侧保留图片亮点 */}
+            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/15" />
           </>
         )}
         <div className="relative container-x flex flex-1 flex-col justify-center">
