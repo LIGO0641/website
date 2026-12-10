@@ -37,7 +37,7 @@ export default async function HomePage() {
           </>
         )}
 
-        <div className="relative flex flex-1 flex-col justify-center pb-8 pt-44 md:pt-52">
+        <div className="relative flex flex-1 flex-col justify-center pb-8 pt-56 md:pt-64">
           <div className="container-x">
             <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
               <div>
