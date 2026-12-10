@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import ProductCard from '@/components/ProductCard';
+import StatCounter from '@/components/StatCounter';
 import { Button } from '@/components/ui/button';
 import {
   getBanners, getHomeBlocks, getProducts,
@@ -100,7 +101,9 @@ export default async function HomePage() {
           <div className="container-x grid grid-cols-2 gap-6 py-8 md:grid-cols-4">
             {stats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="text-3xl font-extrabold text-brand">{stat.value}</p>
+                <p className="text-3xl font-extrabold text-brand">
+                  <StatCounter value={stat.value} />
+                </p>
                 <p className="mt-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">{stat.label}</p>
               </div>
             ))}
