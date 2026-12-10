@@ -23,9 +23,11 @@ import {
 export default function MobileNav({
   nav,
   grouped,
+  dark = false,
 }: {
   nav: NavItem[];
   grouped: { name: string; products: { name: string; href: string }[] }[];
+  dark?: boolean;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -33,7 +35,12 @@ export default function MobileNav({
     <div className="lg:hidden">
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger asChild>
-          <Button variant="outline" size="icon" aria-label="Open menu">
+          <Button
+            variant={dark ? 'ghost' : 'outline'}
+            size="icon"
+            aria-label="Open menu"
+            className={dark ? 'text-white hover:bg-white/10 hover:text-white' : undefined}
+          >
             <Menu />
           </Button>
         </SheetTrigger>

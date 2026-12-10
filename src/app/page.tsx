@@ -20,9 +20,9 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Hero Banner：品牌标题 + 四产品轮播 */}
-      <section className="relative bg-brand-dark text-white">
-        <div className="container-x py-14 md:py-16">
+      {/* Hero Banner：品牌标题 + 四产品轮播（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
+      <section className="relative -mt-16 bg-brand-dark pb-14 pt-[120px] text-white md:pb-16 md:pt-[128px]">
+        <div className="container-x">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
               {hero.title}
