@@ -43,8 +43,9 @@ export default async function HomePage() {
               slug: p.slug,
               name: p.name,
               tagline: p.tagline,
-              // SVG 占位图不进轮播；真实产品图（.webp）到位后自动展示
-              image: p.image.endsWith('.svg') ? '' : p.image,
+              // Hero 内不展示产品图，让背景大图成为唯一视觉主体
+              // （产品图仍在首页产品区、产品详情页使用）
+              image: '',
             }))}
           />
         </div>

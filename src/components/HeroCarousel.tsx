@@ -51,14 +51,14 @@ export default function HeroCarousel({ products }: { products: CarouselProduct[]
               p.image ? 'md:grid-cols-2' : ''
             } ${i === index ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
           >
-            <div className={p.image ? '' : 'mx-auto max-w-2xl text-center'}>
-              <h2 className="text-2xl font-extrabold leading-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] sm:text-3xl lg:text-4xl">
+            <div className={p.image ? '' : 'max-w-2xl'}>
+              <h2 className="text-3xl font-extrabold leading-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] sm:text-4xl lg:text-5xl">
                 {p.name}
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-white/90 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)] sm:text-base">
+              <p className="mt-4 text-base leading-relaxed text-white/90 drop-shadow-[0_1px_4px_rgba(0,0,0,0.9)] sm:text-lg">
                 {p.tagline}
               </p>
-              <div className={`mt-6 flex flex-wrap gap-3 ${p.image ? '' : 'justify-center'}`}>
+              <div className="mt-8 flex flex-wrap gap-3">
                 <Button asChild><Link href={`/products/${p.slug}`}>View Details</Link></Button>
                 <Button asChild variant="secondary"><Link href="/inquiry">Get a Quote</Link></Button>
               </div>
