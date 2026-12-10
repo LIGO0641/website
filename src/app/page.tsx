@@ -44,7 +44,7 @@ export default async function HomePage() {
                 <span className="inline-flex items-center rounded border border-white/35 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-white/90">
                   Metal Products Manufacturer
                 </span>
-                <h1 className="mt-7 text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+                <h1 className="mt-7 text-3xl font-extrabold uppercase leading-[1.08] text-white sm:text-4xl lg:text-5xl xl:text-6xl">
                   {hero.title}
                 </h1>
                 <p className="mt-7 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
