@@ -24,13 +24,17 @@ export default async function HomePage() {
           如需恢复四产品文字轮播，把下方注释的 <HeroCarousel> 取消注释即可。 */}
       <section className="relative -mt-16 min-h-[calc(100vh-0px)] bg-brand-dark">
         {hero.image && (
-          /* eslint-disable-next-line @next/next/no-img-element */
-          <img
-            src={hero.image}
-            alt=""
-            aria-hidden
-            className="absolute inset-0 h-full w-full object-cover"
-          />
+          <>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={hero.image}
+              alt=""
+              aria-hidden
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            {/* 黑色蒙版：30% 透明度，轻微压暗以提升导航与整体质感 */}
+            <div className="absolute inset-0 bg-black/30" />
+          </>
         )}
         <div className="relative container-x">
           {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
