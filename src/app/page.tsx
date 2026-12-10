@@ -20,8 +20,8 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Hero Banner：品牌标题 + 四产品轮播（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
-      <section className="relative -mt-16 bg-brand-dark pb-14 pt-24 text-white md:pb-16 md:pt-28">
+      {/* Hero Banner：四产品轮播满屏（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
+      <section className="relative -mt-16 flex min-h-[calc(100vh-0px)] flex-col justify-center bg-brand-dark pb-10 pt-24 text-white md:pb-12">
         {hero.image && (
           <>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -35,7 +35,7 @@ export default async function HomePage() {
             <div className="absolute inset-0 bg-black/50" />
           </>
         )}
-        <div className="relative container-x">
+        <div className="relative container-x flex flex-1 flex-col justify-center">
           {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
           <h1 className="sr-only">{hero.title}</h1>
           <HeroCarousel

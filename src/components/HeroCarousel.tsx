@@ -40,7 +40,7 @@ export default function HeroCarousel({ products }: { products: CarouselProduct[]
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
       <div
         className={`relative ${
-          hasImages ? 'h-[470px] md:h-[400px] lg:h-[420px]' : 'h-[300px] md:h-[320px]'
+          hasImages ? 'h-[520px] md:h-[480px] lg:h-[520px]' : 'h-[300px] md:h-[320px]'
         }`}
       >
         {products.map((p, i) => (
@@ -67,7 +67,7 @@ export default function HeroCarousel({ products }: { products: CarouselProduct[]
                 <img
                   src={p.image}
                   alt={p.name}
-                  className="h-44 w-full object-cover sm:h-56 md:h-72 lg:h-80"
+                  className="h-52 w-full object-cover sm:h-64 md:h-80 lg:h-96"
                   width={800}
                   height={600}
                 />
