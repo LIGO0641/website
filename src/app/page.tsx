@@ -32,8 +32,8 @@ export default async function HomePage() {
               aria-hidden
               className="absolute inset-0 h-full w-full object-cover"
             />
-            {/* 黑色蒙版：30% 透明度，轻微压暗以提升导航与整体质感 */}
-            <div className="absolute inset-0 bg-black/30" />
+            {/* 黑色蒙版：40% 透明度，提升导航与标题可读性 */}
+            <div className="absolute inset-0 bg-black/40" />
           </>
         )}
 
