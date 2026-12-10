@@ -21,7 +21,7 @@ export default async function HomePage() {
   return (
     <>
       {/* Hero Banner：品牌标题 + 四产品轮播（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
-      <section className="relative -mt-16 bg-brand-dark pb-14 pt-[120px] text-white md:pb-16 md:pt-[128px]">
+      <section className="relative -mt-16 bg-brand-dark pb-14 pt-24 text-white md:pb-16 md:pt-28">
         {hero.image && (
           <>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -36,25 +36,17 @@ export default async function HomePage() {
           </>
         )}
         <div className="relative container-x">
-          <div className="max-w-3xl">
-            <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
-              {hero.title}
-            </h1>
-            <p className="mt-3 text-sm leading-relaxed text-white/80 sm:text-base">
-              {hero.subtitle}
-            </p>
-          </div>
-          <div className="mt-10">
-            <HeroCarousel
-              products={products.slice(0, 4).map((p) => ({
-                slug: p.slug,
-                name: p.name,
-                tagline: p.tagline,
-                // SVG 占位图不进轮播；真实产品图（.webp）到位后自动展示
-                image: p.image.endsWith('.svg') ? '' : p.image,
-              }))}
-            />
-          </div>
+          {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
+          <h1 className="sr-only">{hero.title}</h1>
+          <HeroCarousel
+            products={products.slice(0, 4).map((p) => ({
+              slug: p.slug,
+              name: p.name,
+              tagline: p.tagline,
+              // SVG 占位图不进轮播；真实产品图（.webp）到位后自动展示
+              image: p.image.endsWith('.svg') ? '' : p.image,
+            }))}
+          />
         </div>
       </section>
 
