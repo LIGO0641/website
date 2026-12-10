@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import ProductCard from '@/components/ProductCard';
-import HeroCarousel from '@/components/HeroCarousel';
 import { Button } from '@/components/ui/button';
 import {
   getBanners, getHomeBlocks, getProducts,
@@ -20,34 +19,32 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* Hero Banner：四产品轮播满屏（-mt-16 让深色 Hero 延伸到透明导航栏后面） */}
-      <section className="relative -mt-16 flex min-h-[calc(100vh-0px)] flex-col justify-center bg-brand-dark pb-10 pt-24 text-white md:pb-12">
+      {/* Hero Banner：整幅背景大图满屏（-mt-16 让图片延伸到透明导航栏后面）
+          纯视觉版：Hero 内不放文字/轮播，只保留 SEO 用的隐藏 H1。
+          如需恢复四产品文字轮播，把下方注释的 <HeroCarousel> 取消注释即可。 */}
+      <section className="relative -mt-16 min-h-[calc(100vh-0px)] bg-brand-dark">
         {hero.image && (
-          <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={hero.image}
-              alt=""
-              aria-hidden
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-            {/* 中性渐变纱罩：左侧文字区压暗保证可读，右侧保留图片亮点 */}
-            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/15" />
-          </>
+          /* eslint-disable-next-line @next/next/no-img-element */
+          <img
+            src={hero.image}
+            alt=""
+            aria-hidden
+            className="absolute inset-0 h-full w-full object-cover"
+          />
         )}
-        <div className="relative container-x flex flex-1 flex-col justify-center">
+        <div className="relative container-x">
           {/* 品牌主标题视觉隐藏保留给 SEO（首页唯一 H1），前台不再展示 */}
           <h1 className="sr-only">{hero.title}</h1>
+          {/*
           <HeroCarousel
             products={products.slice(0, 4).map((p) => ({
               slug: p.slug,
               name: p.name,
               tagline: p.tagline,
-              // Hero 内不展示产品图，让背景大图成为唯一视觉主体
-              // （产品图仍在首页产品区、产品详情页使用）
               image: '',
             }))}
           />
+          */}
         </div>
       </section>
 
