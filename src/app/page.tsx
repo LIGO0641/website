@@ -130,7 +130,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 企业优势 */}
+      {/* 企业优势：图片带无缝连排（占位待换真图）+ 悬停文字上浮 */}
       {advantages.length > 0 && (
         <section className="bg-brand-tint py-16">
           <div className="container-x">
@@ -138,14 +138,22 @@ export default async function HomePage() {
               <p className="section-eyebrow">Why Choose Us</p>
               <h2 className="section-title">Our Advantages</h2>
             </div>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 overflow-hidden rounded-lg lg:grid-cols-4">
               {advantages.map((adv, i) => (
-                <div key={adv.title} className="card p-6">
-                  <p className="flex h-10 w-10 items-center justify-center rounded-md bg-brand text-sm font-bold text-white">
-                    {String(i + 1).padStart(2, '0')}
-                  </p>
-                  <h3 className="mt-4 text-base font-bold text-ink">{adv.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{adv.description}</p>
+                <div key={adv.title} className="group bg-white">
+                  {/* 图片占位：四张紧贴无缝，后续替换为真实图 */}
+                  <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-neutral-700 via-neutral-800 to-neutral-900">
+                    <span className="absolute inset-0 flex items-center justify-center text-5xl font-black tracking-tight text-white/20">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                  </div>
+                  {/* 文字区：悬停整体上浮 */}
+                  <div className="px-5 pb-6 pt-6">
+                    <div className="transition-transform duration-300 ease-out group-hover:-translate-y-2">
+                      <h3 className="text-base font-bold text-ink">{adv.title}</h3>
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{adv.description}</p>
+                    </div>
+                  </div>
                 </div>
               ))}
             </div>
